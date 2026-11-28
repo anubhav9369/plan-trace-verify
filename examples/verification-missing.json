@@ -1,0 +1,154 @@
+{
+  "tool": "plan-trace-verify",
+  "tool_version": "1.0.0",
+  "plan_id": "summarise-paper",
+  "plan_goal": "Summarise the Rapids streaming decoder paper for the reading group",
+  "exported_at": "2026-11-27T03:30:42.790598Z",
+  "export_verdict": "PROVEN",
+  "trace": {
+    "recorded_sha256": "d25264a68fb45405a0ce16870d8b6de58aa52da795be05887982aa80e5faebec",
+    "actual_sha256": "d25264a68fb45405a0ce16870d8b6de58aa52da795be05887982aa80e5faebec",
+    "match": true
+  },
+  "evidence": [
+    {
+      "step_id": "s1",
+      "modality": "text",
+      "ref": "logs/fetch.log",
+      "recorded_sha256": "c6fac9f30e32ff2ef62f3b0f1e3a4e38f3a1765a85c6aac2eb34743f8b82e9a8",
+      "actual_sha256": "c6fac9f30e32ff2ef62f3b0f1e3a4e38f3a1765a85c6aac2eb34743f8b82e9a8",
+      "status": "OK"
+    },
+    {
+      "step_id": "s1",
+      "modality": "image",
+      "ref": "shots/arxiv-page.png",
+      "recorded_sha256": "155412fe85a0c2ada29621a09e9b7a9bdedf09ce0ecd7ac3e44da103f3564b6d",
+      "actual_sha256": "155412fe85a0c2ada29621a09e9b7a9bdedf09ce0ecd7ac3e44da103f3564b6d",
+      "status": "OK"
+    },
+    {
+      "step_id": "s2",
+      "modality": "text",
+      "ref": "logs/extract.log",
+      "recorded_sha256": "0e48c6152d44c4a4fd63b50f704c216698270cbc6ca14f74057276f789eefa4a",
+      "actual_sha256": "0e48c6152d44c4a4fd63b50f704c216698270cbc6ca14f74057276f789eefa4a",
+      "status": "OK"
+    },
+    {
+      "step_id": "s2",
+      "modality": "image",
+      "ref": "shots/results-table.png",
+      "recorded_sha256": "155412fe85a0c2ada29621a09e9b7a9bdedf09ce0ecd7ac3e44da103f3564b6d",
+      "actual_sha256": "155412fe85a0c2ada29621a09e9b7a9bdedf09ce0ecd7ac3e44da103f3564b6d",
+      "status": "OK"
+    },
+    {
+      "step_id": "s3",
+      "modality": "text",
+      "ref": "logs/draft.log",
+      "recorded_sha256": "e94dbb69547712ae86da769a6c9dd9e4a335de12a3a498cd84abebace6bc84f4",
+      "actual_sha256": "e94dbb69547712ae86da769a6c9dd9e4a335de12a3a498cd84abebace6bc84f4",
+      "status": "OK"
+    },
+    {
+      "step_id": "s3",
+      "modality": "audio",
+      "ref": "audio/draft-review.m4a",
+      "recorded_sha256": "90c380b3b4c7bb2ea9a415e0547a6f8898ade608458491fa26d05655c8f7875a",
+      "actual_sha256": "90c380b3b4c7bb2ea9a415e0547a6f8898ade608458491fa26d05655c8f7875a",
+      "status": "OK"
+    },
+    {
+      "step_id": "s4",
+      "modality": "text",
+      "ref": "logs/send-deleted.log",
+      "recorded_sha256": "8e6c48173e84a2430180dd037a646d0e0ae60af8f3aa75d5368971140ca81c20",
+      "actual_sha256": null,
+      "status": "MISSING"
+    },
+    {
+      "step_id": "s4",
+      "modality": "image",
+      "ref": "shots/sent-mail.png",
+      "recorded_sha256": "155412fe85a0c2ada29621a09e9b7a9bdedf09ce0ecd7ac3e44da103f3564b6d",
+      "actual_sha256": "155412fe85a0c2ada29621a09e9b7a9bdedf09ce0ecd7ac3e44da103f3564b6d",
+      "status": "OK"
+    },
+    {
+      "step_id": "s4",
+      "modality": "audio",
+      "ref": "audio/send-confirm.m4a",
+      "recorded_sha256": "90c380b3b4c7bb2ea9a415e0547a6f8898ade608458491fa26d05655c8f7875a",
+      "actual_sha256": "90c380b3b4c7bb2ea9a415e0547a6f8898ade608458491fa26d05655c8f7875a",
+      "status": "OK"
+    }
+  ],
+  "steps": {
+    "s1": {
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "verified_modalities": [
+        "image",
+        "text"
+      ],
+      "irreversible": false,
+      "proven": true,
+      "gap": null
+    },
+    "s2": {
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "verified_modalities": [
+        "image",
+        "text"
+      ],
+      "irreversible": false,
+      "proven": true,
+      "gap": null
+    },
+    "s3": {
+      "modalities": [
+        "audio",
+        "text"
+      ],
+      "verified_modalities": [
+        "audio",
+        "text"
+      ],
+      "irreversible": false,
+      "proven": true,
+      "gap": null
+    },
+    "s4": {
+      "modalities": [
+        "audio",
+        "image",
+        "text"
+      ],
+      "verified_modalities": [
+        "audio",
+        "image"
+      ],
+      "irreversible": true,
+      "proven": true,
+      "gap": null
+    }
+  },
+  "unlisted_refs": [
+    "logs/send.log"
+  ],
+  "counts": {
+    "evidence_ok": 8,
+    "evidence_modified": 0,
+    "evidence_missing": 1,
+    "evidence_unsafe": 0,
+    "steps_proven": 4,
+    "steps_total": 4
+  },
+  "verdict": "GAPS"
+}
